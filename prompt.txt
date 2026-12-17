@@ -1,0 +1,7 @@
+Build a make.fun entry for "Self-Incriminating Bug Lines: The Long Comedy Jam":
+one funny bug-report subject line (max 200 characters) where the reporter is
+obviously at fault, sharp in one breath, funny to a general audience, with the
+turn on the last words. Diverge at least 10 candidates across at least 3 angle
+families, discard the 2 most obvious per family, duel finalists in both orders
+(flip = draw) against the stock template and a shadow champion, then package
+main.py writing /output/entry.txt with tests, README, MIT license, and CI.
